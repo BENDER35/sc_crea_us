@@ -1,0 +1,15 @@
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.AssemblyInfoInputs.cache
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.AssemblyInfo.cs
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.sourcelink.json
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/bin/Release/net10.0/win-x64/WindowsUserCreator.exe
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/bin/Release/net10.0/win-x64/WindowsUserCreator.deps.json
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/bin/Release/net10.0/win-x64/WindowsUserCreator.runtimeconfig.json
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/bin/Release/net10.0/win-x64/WindowsUserCreator.dll
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/bin/Release/net10.0/win-x64/WindowsUserCreator.pdb
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.dll
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/refint/WindowsUserCreator.dll
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.pdb
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/WindowsUserCreator.genruntimeconfig.cache
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/obj/Release/net10.0/win-x64/ref/WindowsUserCreator.dll

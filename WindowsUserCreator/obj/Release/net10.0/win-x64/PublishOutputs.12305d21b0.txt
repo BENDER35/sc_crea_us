@@ -1,0 +1,5 @@
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/published/WindowsUserCreator.exe
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/published/WindowsUserCreator.dll
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/published/WindowsUserCreator.deps.json
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/published/WindowsUserCreator.runtimeconfig.json
+/home/bender/Descargas/sc_crea_us/WindowsUserCreator/published/WindowsUserCreator.pdb
